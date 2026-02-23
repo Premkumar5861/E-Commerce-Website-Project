@@ -1,0 +1,46 @@
+#navbar img{
+    height: 50px;
+}
+#navbar{
+    flex-direction: column;
+}
+#navbar ul li a{
+    display: block;
+    padding: 2px 4px;
+    font-size: 15px;
+    font-family: 600;
+}
+#home{
+    padding: 35px 0px ;
+    line-height: 5px;
+}#home h1{
+    font-size: 30px;
+    padding: 10px 10px;
+    padding-top: 10px;
+
+}
+#services .box{
+    display: flex;
+    flex-direction: column;
+    margin: 5px;
+    padding: 38px;
+   
+}
+#services{
+    display: flex;
+    flex-direction: column;
+}
+#products {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+#products img{
+    height: 85px;
+}
+#contect-box, input{
+    border-radius: 20px;
+}

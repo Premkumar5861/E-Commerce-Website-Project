@@ -1,0 +1,13 @@
+(globalThis["webpackChunk_canva_web"] = globalThis["webpackChunk_canva_web"] || []).push([[73096],{
+
+/***/ 703330:
+function(_, __, __webpack_require__) {__webpack_require__.n_x = __webpack_require__.n;const __web_req__ = __webpack_require__;__web_req__(905716);globalThis._5f74ec40302898c5a55451c9fbd04240 = globalThis._5f74ec40302898c5a55451c9fbd04240 || {};(function(__c) {var B=__c.B;var iJc,lJc,mJc,nJc,oJc,pJc,qJc,rJc,sJc,jJc;__c.hJc=function(a,b){a=JSON.stringify(b(a));return btoa(a).replace(/[+]/g,"-").replace(/[/]/g,"_").replace(/[=]/g,"")};iJc=function(a,b){return __c.Li?__c.Ii("SEARCH",{aba:{section:b},Ao:{q:a}}):__c.Oe(__c.Ne(__c.Me(["search",b]),"q",a))};
+__c.kJc=function(a,b){var c=a.options;switch(c.type){case "TEMPLATES":return new __c.Mi({path:iJc(a.query,"templates"),target:__c.Di(b?.target)});case "YOUR_DESIGNS":return new __c.Mi({path:iJc(a.query,"designs"),target:__c.Di(b?.target)});case "UNIVERSAL":return c=a.query,a=(a=a.Aa)?__c.hJc(a,jJc.serialize):void 0,c=__c.Li?__c.Ii("UNIVERSAL_SEARCH",{Ao:{q:c,PDf:a}}):__c.Oe(__c.Ne(__c.Ne(__c.Me(["search"]),"q",c),"ui",a)),new __c.Mi({path:c,target:__c.Di(b?.target)});default:throw new __c.n(c);}};
+lJc=function(){var a=window;a.addEventListener("dragstart",b=>{b.target!=null&&(b.target instanceof a.HTMLElement&&b.target.draggable===!1||b.target instanceof a.SVGElement)&&(b.preventDefault(),b.stopPropagation())},!0)};mJc=__c.E(()=>[0,6,1,2,3,4,5]);nJc=B(()=>({type:__c.p("A?",1,"ALL")}));oJc=B(()=>({type:__c.p("A?",4,"YOUR_PROJECTS")}));pJc=B(()=>({type:__c.p("A?",2,"SHARED_WITH_YOU")}));qJc=B(()=>({type:__c.p("A?",3,"SPECIFIC_OWNER"),id:__c.N(1)}));
+rJc=__c.D(()=>({type:[1,nJc,4,oJc,2,pJc,3,qJc]}),()=>({}));sJc=__c.E(()=>[1,2,3,4,5,6]);jJc=B(()=>({domain:__c.Ka(1,mJc),Fp:__c.u(2,rJc),Ca:__c.Q(3),yHe:__c.Ka(4,sJc),jwf:__c.Jj(5)}));__c.Lh.prototype.OU=__c.ca(33,async function(a){const b=(0,__c.Pb)()();try{b.r(await b.s(this.zJa.OU(a)))}finally{b.s()}});
+__c.Jh.prototype.OU=__c.ca(32,async function(a){const b=__c.h(this.store.search,"Search proto must exist to navigateToSearch"),c=__c.h(a.LVb?b.uk.find(d=>d.type===a.LVb):this.store.fub,`No SearchTab proto found for searchTabType: ${a.LVb}`);c.type==="PRIVATE_CONTENT"?this.Ad.OU({query:a.query,options:{type:"YOUR_DESIGNS"}},{target:"_self"}):__c.$ta(this,{tCc:b,vCc:c,params:__c.aua(this,a),HV:!1})});
+__c.aj.prototype.OU=__c.ca(31,async function(a,b){const c=(0,__c.Pb)()();try{c.r(await c.s(this.ng.JO(__c.kJc(a,b))))}finally{c.s()}});var tJc=!1;tJc||typeof window==="undefined"||(lJc(),tJc=!0);
+}).call(globalThis, globalThis._5f74ec40302898c5a55451c9fbd04240);}
+
+}])
+//# sourceMappingURL=sourcemaps/7e7d9fed72fc620e.js.map
