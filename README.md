@@ -1,9 +1,3 @@
-Super! Neenga ippo upload panna files-ah (`index.html`, `style.css`, etc.) base panni, unga **E-commerce Website** project-ukku oru professional GitHub README ready panni iruken.
-
-Indha content-ah அப்படியே unga repository-la `README.md` file-la paste pannidunga:
-
----
-
 # 🛒 E-Commerce Website Project
 
 A fully responsive, modern E-commerce landing page template built using **HTML5** and **CSS3**. This project features a clean UI, interactive elements, and a mobile-friendly design.
@@ -59,13 +53,4 @@ The project uses a dark-themed navigation bar and a high-quality background imag
 
 ---
 
-**Developed by [Your Name]** *Feel free to star ⭐ this repository if you found it helpful!*
 
----
-
-### Tips for GitHub:
-
-* **Images:** Unga code-la `Static/images/` path-la files irukanu check pannikonga. Github-la folder structure correct-ah irundha dhaan images load aagum.
-* **Live Link:** Neenga GitHub Pages use panni project-ah live panni andha link-ah README-la "Demo" nu add panna innum nalla irukkum.
-
-**Vera ethavathu update pannanuma? Illa idhu ungalukku ok-va?**
